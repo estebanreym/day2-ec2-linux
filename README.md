@@ -1,8 +1,3 @@
-Day 2: EC2 ubuntu
-
-After successfully launching the instance, and then trying to connect to it I found a blackhole route, I started the debugging by checking Security Groups and RouteTables
-
-The issue stemmed from the VPC not having an internet gateway attached 
 
 # Day 2: Ubuntu EC2 via AWS CLI, SSH & Linux Basics
 
