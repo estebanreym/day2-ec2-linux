@@ -10,7 +10,7 @@
 After launching the instance, `ssh` timed out on port 22. Here is how I traced and fixed it:
 1. Checked my public IP and confirmed the security group already had my `/32` CIDR rule.
 2. Inspected the VPC's main route table and found the `0.0.0.0/0` route pointing to an IGW in a `blackhole` state.
-3. Checked `describe-internet-gateways` and confirmed the VPC had no active IGW.
+3. Checked `describe-internet-gateways` and confirmed the VPC had no active Internet Gateways.
 4. Created a new IGW, attached it to the VPC, and updated the `0.0.0.0/0` route with `replace-route` 
 
 ## Linux Permissions & Services
